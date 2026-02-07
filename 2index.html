@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Rose Day Mamulu ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff6f91, #ff9671);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.18);
+      padding: 40px;
+      border-radius: 22px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+      max-width: 380px;
+    }
+
+    h1 {
+      font-size: 2.6em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.5;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 14px 28px;
+      font-size: 1em;
+      border: none;
+      border-radius: 30px;
+      background: white;
+      color: #ff4f81;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.06);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    /* BIGGER ROSE */
+    .rose {
+      font-size: 6em;
+      margin-top: 25px;
+      animation: pop 1s ease;
+      cursor: pointer;
+    }
+
+    @keyframes pop {
+      0% { transform: scale(0); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Happy Rose Day Mamulu ❤️</h1>
+    <p>Tap below to receive your rose</p>
+
+    <button onclick="showRose()">Tap for something special</button>
+
+    <div id="surprise" class="hidden">
+      <div class="rose" onclick="playMusic()">🌹</div>
+      <p>
+        I know we don't require a day to celebrate these things.<br>
+        You will always be my most special.<br>
+        So this rose is for you mo baba,<br>
+        because you are my everything ❤️🧿
+      </p>
+    </div>
+
+    <!-- MUSIC -->
+    <audio id="music" loop>
+      <source src="Tu Agar Meri Dhurandhar (pagalall.com).mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <script>
+    function showRose() {
+      document.getElementById("surprise").classList.remove("hidden");
+    }
+
+    function playMusic() {
+      const music = document.getElementById("music");
+      music.play();
+    }
+  </script>
+
+</body>
+</html>
